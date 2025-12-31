@@ -43,3 +43,5 @@ cd react-snake-game
 npm install
 npm start
 ```
+
+🔗 Live Demo: https://ken-deku.github.io/snake-game
